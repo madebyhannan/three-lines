@@ -2,7 +2,7 @@
 
 Someone wrote three lines. An AI turned them into 500 words. This skill turns them back.
 
-**[Download Three Lines for Claude (.zip)](https://github.com/pathfinder-codedev/three-lines/raw/refs/heads/main/three-lines.zip)** · [How to install](#how-to-install)
+**[Download Three Lines for Claude (.zip)](https://github.com/madebyhannan/three-lines/raw/refs/heads/main/three-lines.zip)** · [How to install](#how-to-install)
 
 ## The email
 
@@ -19,9 +19,15 @@ Someone wrote three lines. An AI turned them into 500 words. This skill turns th
 **Biggest offender:** “I just wanted to reach out to see if you might possibly”  
 Twelve words in and we’re still in the driveway.
 
+**The roast**  
+At this rate the proposal will be ready before the question is.
+
+**Verdict**  
+Friday. They need it Friday.
+
 ## How to install
 
-1. Download **three-lines.zip** above. Leave it zipped.
+1. Download **three-lines.zip** above. Skip GitHub’s green Code button, which downloads the entire repository. Leave it zipped.
 2. In Claude, open **Customize → Skills**. Select **+**, then **Upload a skill**. If you see **Create skill** first, open it to find the upload option.
 3. Upload the ZIP and enable **Three Lines**.
 4. Start a chat, type **“What do they actually want?”** and paste the message.
